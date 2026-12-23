@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Aibek",
+    "email": "aibek@example.com",
+    "title": "Junior Backend Developer",
+    "bio": "SE student learning Node.js, Express and databases."
+  },
+  {
+    "id": 2,
+    "name": "Dana Nurlan",
+    "email": "dana@example.com",
+    "title": "Frontend Developer",
+    "bio": "Working with HTML, CSS, JavaScript and React."
+  }
+]
